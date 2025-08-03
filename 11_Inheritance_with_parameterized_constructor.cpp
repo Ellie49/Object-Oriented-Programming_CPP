@@ -1,6 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
-
+///single-level Inheritance
 class Person { // parent or base class
 public:
     string name;
